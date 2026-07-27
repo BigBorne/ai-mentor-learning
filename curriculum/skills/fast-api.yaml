@@ -1,0 +1,61 @@
+category: fastapi
+
+skills:
+  - id: fastapi.routes
+    title: Маршруты FastAPI
+    difficulty: beginner
+    estimated_minutes: 120
+    mandatory: true
+
+    prerequisites:
+      - python.functions
+      - http.basics
+
+    theory_points:
+      - FastAPI application
+      - path operation
+      - GET
+      - POST
+      - path parameters
+      - query parameters
+      - request body
+
+    practice:
+      - title: API пользователей
+        description: >
+          Создать endpoints для регистрации и получения
+          информации о пользователе.
+
+    interview_questions:
+      - Чем path parameter отличается от query parameter?
+      - Для чего нужен status code?
+      - Что такое request body?
+
+  - id: fastapi.async_database
+    title: FastAPI и асинхронная база данных
+    difficulty: intermediate
+    estimated_minutes: 240
+    mandatory: true
+
+    prerequisites:
+      - python.asyncio
+      - sql.postgresql
+      - sqlalchemy.async_session
+      - fastapi.routes
+
+    theory_points:
+      - AsyncSession
+      - dependency injection
+      - транзакции
+      - session lifecycle
+
+    practice:
+      - title: CRUD пользователей
+        description: >
+          Создать асинхронный CRUD пользователей
+          с PostgreSQL и SQLAlchemy.
+
+    interview_questions:
+      - Почему нельзя использовать одну сессию для всех запросов?
+      - Для чего нужна транзакция?
+      - Что делает dependency injection?

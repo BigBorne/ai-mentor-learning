@@ -1,0 +1,66 @@
+category: python_core
+
+skills:
+  - id: python.functions
+    title: Функции Python
+    difficulty: beginner
+    estimated_minutes: 90
+    mandatory: true
+    prerequisites: []
+
+    theory_points:
+      - объявление функции
+      - параметры и аргументы
+      - возвращаемое значение
+      - позиционные аргументы
+      - именованные аргументы
+      - args и kwargs
+
+    practice:
+      - title: Проверка пароля
+        description: >
+          Написать функцию, которая проверяет длину пароля
+          и наличие цифр.
+
+      - title: Фильтрация пользователей
+        description: >
+          Написать функцию, которая возвращает только активных
+          пользователей из списка.
+
+    interview_questions:
+      - Чем параметр отличается от аргумента?
+      - Что возвращает функция без return?
+      - Для чего нужны args и kwargs?
+
+  - id: python.exceptions
+    title: Исключения Python
+    difficulty: beginner
+    estimated_minutes: 90
+    mandatory: true
+
+    prerequisites:
+      - python.functions
+
+    theory_points:
+      - try
+      - except
+      - else
+      - finally
+      - raise
+      - собственные исключения
+
+    practice:
+      - title: Безопасное преобразование
+        description: >
+          Написать функцию преобразования строки в число
+          с обработкой неправильного ввода.
+
+      - title: Собственное исключение
+        description: >
+          Создать исключение InvalidUserAgeError и использовать
+          его при проверке возраста пользователя.
+
+    interview_questions:
+      - Зачем нужен блок finally?
+      - Чем raise отличается от except?
+      - Почему нежелательно везде использовать except Exception?
