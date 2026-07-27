@@ -1,0 +1,85 @@
+category: databases
+
+skills:
+  - id: sql.basics
+    title: Основы SQL
+    difficulty: beginner
+    estimated_minutes: 120
+    mandatory: true
+    prerequisites: []
+
+    theory_points:
+      - SELECT
+      - FROM
+      - WHERE
+      - ORDER BY
+      - LIMIT
+      - INSERT
+      - UPDATE
+      - DELETE
+
+    practice:
+      - title: Выборка пользователей
+        description: >
+          Получить активных пользователей старше 18 лет
+          и отсортировать их по дате регистрации.
+
+    interview_questions:
+      - Для чего используется WHERE?
+      - Чем DELETE отличается от DROP?
+      - В каком порядке выполняются части SQL-запроса?
+
+  - id: sql.joins
+    title: Объединение таблиц через JOIN
+    difficulty: intermediate
+    estimated_minutes: 150
+    mandatory: true
+
+    prerequisites:
+      - sql.basics
+
+    theory_points:
+      - INNER JOIN
+      - LEFT JOIN
+      - ключи для соединения таблиц
+      - отношения между таблицами
+
+    practice:
+      - title: Пользователи и учебные планы
+        description: >
+          Получить пользователей вместе с их активными
+          учебными планами.
+
+    interview_questions:
+      - Чем INNER JOIN отличается от LEFT JOIN?
+      - Что произойдёт, если условие JOIN указано неправильно?
+
+  - id: sql.postgresql
+    title: PostgreSQL
+    difficulty: intermediate
+    estimated_minutes: 180
+    mandatory: true
+
+    prerequisites:
+      - sql.basics
+      - sql.joins
+
+    theory_points:
+      - типы данных PostgreSQL
+      - primary key
+      - foreign key
+      - unique constraint
+      - check constraint
+      - индексы
+      - транзакции
+
+    practice:
+      - title: Модель учебного приложения
+        description: >
+          Создать таблицы пользователей, учебных планов
+          и учебных дней со связями и ограничениями.
+
+    interview_questions:
+      - Чем PostgreSQL отличается от SQLite?
+      - Для чего нужен индекс?
+      - Что такое транзакция?

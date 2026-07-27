@@ -1,0 +1,18 @@
+id: junior_python_backend
+title: Junior Python Backend Developer
+version: 1
+
+description: >
+  Учебная программа для подготовки начинающего Python Backend
+  разработчика к созданию проектов и прохождению собеседований.
+
+target_level: junior
+
+estimated_days: 30
+
+language: ru
+
+goals:
+  - изучить основы backend-разработки
+  - создать полноценный pet-проект
+  - подготовиться к техническому собеседованию

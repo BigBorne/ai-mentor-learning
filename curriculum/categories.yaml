@@ -1,0 +1,32 @@
+categories:
+  - id: python_core
+    title: Python Core
+    position: 1
+
+  - id: oop
+    title: Объектно-ориентированное программирование
+    position: 2
+
+  - id: asyncio
+    title: Асинхронное программирование
+    position: 3
+
+  - id: databases
+    title: SQL и PostgreSQL
+    position: 4
+
+  - id: backend
+    title: HTTP и Backend
+    position: 5
+
+  - id: fastapi
+    title: FastAPI
+    position: 6
+
+  - id: testing
+    title: Тестирование
+    position: 7
+
+  - id: infrastructure
+    title: Инфраструктура
+    position: 8
